@@ -1,95 +1,84 @@
-# Olá, eu sou o Cássio Filipe 👋
+[# Olá, eu sou o Cássio Filipe 👋
 
-🎓 Estudante de Engenharia de Software  
-💻 Desenvolvedor em formação apaixonado por tecnologia, programação e hardware.
+🎓 Estudante do 2º período de Engenharia de Software no ICEV  
+💻 Desenvolvedor em formação, com foco em Java, backend e sistemas  
+🎮 Estagiário em um projeto de desenvolvimento de jogos com C# e Unity 2D
 
-Estou construindo minha carreira com foco em desenvolvimento de software, buscando unir uma base sólida em Ciência da Computação com experiência prática por meio de projetos pessoais.
+Estou construindo minha base em programação e Engenharia de Software por meio da graduação, do estágio e de projetos pessoais. Gosto de compreender a lógica antes de implementar e de evoluir cada projeto em etapas pequenas, testáveis e bem organizadas.
+
+Meu principal projeto é a **E.V.A.**, que começou como um sistema de gerenciamento de estoque em console e será desenvolvida gradualmente até se tornar uma assistente pessoal com automações e memória, mantendo foco em privacidade e funcionamento local.
 
 ---
 
 ## 🚀 Sobre mim
 
-- 🎓 Estudante de Engenharia de Software (2º período)
-- 💻 Interesse em Desenvolvimento de Software, Arquitetura de Software e Programação Orientada a Objetos
-- 🧠 Estudando Java, Estruturas de Dados, Lógica para Computação e Engenharia de Software
-- 🔍 Sempre buscando aprender novas tecnologias e boas práticas de desenvolvimento
-- 🎯 Objetivo: tornar-me um Engenheiro de Software altamente qualificado
+- ☕ Atualmente aprofundando meus conhecimentos em Java e Programação Orientada a Objetos
+- 🧠 Estudando Algoritmos e Estruturas de Dados, Lógica e fundamentos de Engenharia de Software
+- 🗄️ Aprendendo persistência de dados com SQL, PostgreSQL e JDBC
+- 🛠️ Praticando versionamento com Git e GitHub em projetos reais
+- 🎯 Buscando atuar com backend, sistemas, infraestrutura e automação
+- 📚 Interessado em desenvolver software bem estruturado, confiável e fácil de manter
 
 ---
 
 ## 📚 Atualmente estudando
 
-- ☕ Java
-- 📦 Programação Orientada a Objetos
-- 📐 Algoritmos e Estruturas de Dados
-- 🏗️ Engenharia de Software
-- 🔄 Git e GitHub
-- 🗄️ Banco de Dados
-- 🇺🇸 Inglês Técnico
+- Java e Programação Orientada a Objetos
+- Algoritmos e Estruturas de Dados
+- SQL, PostgreSQL e JDBC
+- Maven e organização de projetos Java
+- Processos de Produção de Software
+- Lógica e Álgebra Linear
+- Inglês técnico
 
 ---
 
-## 💻 Tecnologias
+## 💻 Tecnologias em aprendizado e uso
 
-### Linguagens
-
-- Java
-- Python
-- C
-- C#
-
-### Ferramentas
-
-- Git
-- GitHub
-- VS Code
-- IntelliJ IDEA
+**Linguagens:** Java, C#, Python, C e SQL  
+**Banco de dados:** PostgreSQL  
+**Tecnologias:** JDBC, Maven e Unity 2D  
+**Ferramentas e ambiente:** Git, GitHub, Linux, IntelliJ IDEA, VS Code e DBeaver
 
 ---
 
-## 🚧 Projetos
+## 🚧 Projeto em destaque
 
-### 🤖 E.V.A.
+### 🤖 [E.V.A.](https://github.com/Cassio06/E.V.A)
 
-Assistente pessoal desenvolvido em Java.
+Projeto pessoal desenvolvido em Java para aplicar, de forma progressiva, os conhecimentos adquiridos durante a graduação. A primeira etapa da E.V.A. é um sistema de gerenciamento de estoque; sua arquitetura e suas funcionalidades serão ampliadas ao longo dos próximos anos.
 
-Projeto criado para aplicar conceitos de Programação Orientada a Objetos, organização de código e arquitetura de software. A ideia é evoluir continuamente o sistema durante a graduação.
+**MARK I — concluída**
 
-### 📦 Sistema de Gerenciamento de Estoque
+- Aplicação em console com cadastro, busca, listagem e edição de produtos
+- Operações de venda e reposição de estoque
+- Validação de entradas e regras de negócio
+- Uso de Programação Orientada a Objetos, encapsulamento e Collections
+- Separação de responsabilidades entre as classes
 
-Projeto em Java desenvolvido para praticar:
+**[MARK II — em desenvolvimento](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)**
 
-- Programação Orientada a Objetos
-- Encapsulamento
-- Collections
-- Validação de dados
-- Organização em classes
-- Manipulação de estoque
-
-### 💼 Portal de Empregos
-
-Projeto voltado ao desenvolvimento de um sistema para gerenciamento e divulgação de vagas de emprego.
+- Projeto estruturado com Maven
+- Persistência de dados com JDBC e PostgreSQL
+- Camada Repository para centralizar o acesso ao banco de dados
+- Cadastro, listagem, busca e edição de produtos já persistidos
+- Credenciais do banco mantidas fora do repositório por variável de ambiente
+- Integração de vendas, reposições e histórico de movimentações em andamento
 
 ---
 
-## 🎯 Objetivos
+## 🎯 Direção profissional
 
-Durante a graduação pretendo:
-
-- Construir um portfólio sólido
-- Desenvolver projetos completos
-- Aprender boas práticas de Engenharia de Software
-- Conquistar uma oportunidade de estágio
-- Evoluir continuamente como desenvolvedor
+Quero aprofundar minha formação em desenvolvimento backend e construção de sistemas, acumulando experiência prática sem abandonar os fundamentos. Ao longo da graduação, pretendo evoluir a E.V.A. até transformá-la em meu projeto de conclusão de curso.
 
 ---
 
 ## 📫 Contato
 
-🔗 LinkedIn: https://www.linkedin.com/in/cássio-filipe-braga-239881328
-
-📧 Email: cassiofilipe439@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/cassio-filipe-braga/)
+- [GitHub](https://github.com/Cassio06)
+- [E-mail](mailto:cassiofilipe439@gmail.com)
 
 ---
 
-⭐ Sempre aberto a aprender, colaborar em projetos e compartilhar conhecimento.
+⭐ Sempre aberto a aprender, colaborar em projetos e compartilhar conhecimento.](https://www.linkedin.com/in/cassio-filipe-braga/)
