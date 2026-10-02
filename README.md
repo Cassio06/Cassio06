@@ -1,84 +1,73 @@
-[# Olá, eu sou o Cássio Filipe 👋
+<div align="center">
 
-🎓 Estudante do 2º período de Engenharia de Software no ICEV  
-💻 Desenvolvedor em formação, com foco em Java, backend e sistemas  
-🎮 Estagiário em um projeto de desenvolvimento de jogos com C# e Unity 2D
+# Cássio Filipe
 
-Estou construindo minha base em programação e Engenharia de Software por meio da graduação, do estágio e de projetos pessoais. Gosto de compreender a lógica antes de implementar e de evoluir cada projeto em etapas pequenas, testáveis e bem organizadas.
+**Java • Backend • Sistemas**
 
-Meu principal projeto é a **E.V.A.**, que começou como um sistema de gerenciamento de estoque em console e será desenvolvida gradualmente até se tornar uma assistente pessoal com automações e memória, mantendo foco em privacidade e funcionamento local.
+Estudante de Engenharia de Software no ICEV, em Teresina–PI.<br>
+Construindo a E.V.A. e transformando problemas do dia a dia em software.
 
----
+[![Java](https://img.shields.io/badge/Java-312E81?style=flat-square)](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)
+[![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)
+[![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)](https://github.com/Cassio06)
 
-## 🚀 Sobre mim
+[LinkedIn](https://www.linkedin.com/in/cassio-filipe-braga/) · [E-mail](mailto:cassiofilipe439@gmail.com) · [E.V.A. — desenvolvimento atual](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)
 
-- ☕ Atualmente aprofundando meus conhecimentos em Java e Programação Orientada a Objetos
-- 🧠 Estudando Algoritmos e Estruturas de Dados, Lógica e fundamentos de Engenharia de Software
-- 🗄️ Aprendendo persistência de dados com SQL, PostgreSQL e JDBC
-- 🛠️ Praticando versionamento com Git e GitHub em projetos reais
-- 🎯 Buscando atuar com backend, sistemas, infraestrutura e automação
-- 📚 Interessado em desenvolver software bem estruturado, confiável e fácil de manter
+</div>
 
 ---
 
-## 📚 Atualmente estudando
+## Do hardware ao software
 
-- Java e Programação Orientada a Objetos
-- Algoritmos e Estruturas de Dados
-- SQL, PostgreSQL e JDBC
-- Maven e organização de projetos Java
-- Processos de Produção de Software
-- Lógica e Álgebra Linear
-- Inglês técnico
+Minha experiência com informática e revenda de hardware me colocou perto de problemas concretos: acompanhar produtos, controlar quantidades e entender custos e margens. Hoje, uso essa vivência para orientar meu aprendizado em desenvolvimento de sistemas.
 
----
+Curso o **2º período de Engenharia de Software no ICEV** e concentro meus estudos em **Java e backend**. Também colaboro na **2 Palitos Studio**, no desenvolvimento de um jogo 2D com **C# e Unity**.
 
-## 💻 Tecnologias em aprendizado e uso
+Gosto de entender o que acontece por trás de uma implementação: como uma regra protege os dados, como uma operação chega ao banco e como testar um comportamento antes de ampliar o sistema.
 
-**Linguagens:** Java, C#, Python, C e SQL  
-**Banco de dados:** PostgreSQL  
-**Tecnologias:** JDBC, Maven e Unity 2D  
-**Ferramentas e ambiente:** Git, GitHub, Linux, IntelliJ IDEA, VS Code e DBeaver
+## E.V.A. — meu projeto principal
 
----
+### [Entidade Virtual Adaptativa](https://github.com/Cassio06/E.V.A)
 
-## 🚧 Projeto em destaque
+Um projeto autoral que começou como controle de estoque e tem como direção evoluir para uma assistente pessoal e operacional, com dados locais, automações e integração com IA.
 
-### 🤖 [E.V.A.](https://github.com/Cassio06/E.V.A)
+A E.V.A. cresce por gerações chamadas **MARKs**. Cada etapa acrescenta funcionalidades e registra minha evolução em programação e Engenharia de Software.
 
-Projeto pessoal desenvolvido em Java para aplicar, de forma progressiva, os conhecimentos adquiridos durante a graduação. A primeira etapa da E.V.A. é um sistema de gerenciamento de estoque; sua arquitetura e suas funcionalidades serão ampliadas ao longo dos próximos anos.
+**MARK I concluída · MARK II em desenvolvimento**
 
-**MARK I — concluída**
+| Evolução | Aplicação no projeto |
+| --- | --- |
+| Domínio e regras | Produtos, venda, reposição, validações e controle de estoque |
+| Persistência | PostgreSQL e JDBC, com acesso a dados concentrado em Repository |
+| Valores monetários | Custos, preços e cálculos representados por `BigDecimal` |
+| Testes | Casos com JUnit para venda, reposição e rejeição de operações inválidas |
 
-- Aplicação em console com cadastro, busca, listagem e edição de produtos
-- Operações de venda e reposição de estoque
-- Validação de entradas e regras de negócio
-- Uso de Programação Orientada a Objetos, encapsulamento e Collections
-- Separação de responsabilidades entre as classes
+**Agora:** desenvolvendo o histórico de vendas e consolidando a persistência e a consistência das operações.
 
-**[MARK II — em desenvolvimento](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii)**
+**Depois:** consultas e relatórios, interface desktop, API e automações. IA local, memória e voz fazem parte da visão de longo prazo.
 
-- Projeto estruturado com Maven
-- Persistência de dados com JDBC e PostgreSQL
-- Camada Repository para centralizar o acesso ao banco de dados
-- Cadastro, listagem, busca e edição de produtos já persistidos
-- Credenciais do banco mantidas fora do repositório por variável de ambiente
-- Integração de vendas, reposições e histórico de movimentações em andamento
+[Explorar a MARK I](https://github.com/Cassio06/E.V.A) · [Acompanhar a MARK II](https://github.com/Cassio06/E.V.A/tree/eva/mark-ii) · [Ver os testes de produto](https://github.com/Cassio06/E.V.A/blob/eva/mark-ii/src/test/java/br/com/cassio/eva/ProdutoTest.java)
 
----
+## Outros projetos
 
-## 🎯 Direção profissional
+### [Portal de Empregos Acadêmico](https://github.com/Cassio06/portal-de-empregos)
 
-Quero aprofundar minha formação em desenvolvimento backend e construção de sistemas, acumulando experiência prática sem abandonar os fundamentos. Ao longo da graduação, pretendo evoluir a E.V.A. até transformá-la em meu projeto de conclusão de curso.
+Projeto acadêmico desenvolvido em equipe com **C**, conectando empresas, alunos e ex-alunos por meio de vagas e candidaturas. Inclui perfis de acesso, gerenciamento administrativo e persistência em arquivos de texto.
+
+## O que estou aprofundando
+
+- **Java e POO:** modelagem de domínio, regras de negócio e separação de responsabilidades.
+- **SQL, PostgreSQL e JDBC:** persistência, consultas e integridade dos dados.
+- **JUnit e Maven:** testes de comportamento e organização do projeto.
+- **Algoritmos e estruturas de dados:** fundamentos aplicados durante a graduação.
+
+Quero seguir na construção de sistemas backend, desktop e automações, evoluindo a E.V.A. como portfólio e futura proposta de TCC.
 
 ---
 
-## 📫 Contato
+<div align="center">
 
-- [LinkedIn](https://www.linkedin.com/in/cassio-filipe-braga/)
-- [GitHub](https://github.com/Cassio06)
-- [E-mail](mailto:cassiofilipe439@gmail.com)
+**Um problema real. Uma implementação compreendida. Uma versão de cada vez.**
 
----
-
-⭐ Sempre aberto a aprender, colaborar em projetos e compartilhar conhecimento.](https://www.linkedin.com/in/cassio-filipe-braga/)
+</div>
