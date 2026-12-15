@@ -20,7 +20,7 @@ I implemented customer and consultant management, contracts, history, and a VIP 
 
 **Hardware resale management · In use in my business**
 
-I use Lote a Lote to track purchases, inventory, sales, and margins. I defined the requirements based on my day-to-day work and guided the product's development with AI agents, which wrote the code. The public repository documents the foundation currently in development.
+I use Lote a Lote to track purchases, inventory, sales, and margins in my hardware resale business. I defined the requirements based on how I run the business and guided development. AI coding agents generated the implementation. The public repository documents the project's foundation.
 
 ### [E.V.A.](https://github.com/Cassio06/E.V.A.)
 
@@ -40,4 +40,4 @@ I'm building the core of a local-first personal assistant. The first planned mod
 ## What I'm learning
 
 - **Java and backend development:** Domain modeling, API development, SQL and PostgreSQL, and automated testing.
-- **Infrastructure and DevOps:** I use my Proxmox homelab to practice deploying applications on Linux and sending encrypted off-site backups to Google Drive with rclone.
+- **Infrastructure and DevOps:** Deploying applications on Linux in my Proxmox homelab.
