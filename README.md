@@ -39,4 +39,5 @@ I'm building the core of a local-first personal assistant. The first planned mod
 
 ## What I'm learning
 
-Domain modeling, APIs, SQL and PostgreSQL, automated testing, and deploying applications on Linux.
+- **Java and backend development:** Domain modeling, API development, SQL and PostgreSQL, and automated testing.
+- **Infrastructure and DevOps:** I use my Proxmox homelab to practice deploying applications on Linux and sending encrypted off-site backups to Google Drive with rclone.
