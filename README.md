@@ -14,7 +14,7 @@ Estudo no iCEV, em Teresina (PI), e busco estágio em desenvolvimento backend. T
 
 Implementei clientes, consultores, contratos, histórico e a fila VIP, que aloca clientes conforme a especialização e a carga de cada consultor.
 
-[Ver o código de alocação](https://github.com/Cassio06/sistema-de-gestao-de-consultoria/blob/main/src/main/java/br/com/planilhacerta/service/ConsultorService.java) · [Rodar a demonstração com dados fictícios](https://github.com/Cassio06/sistema-de-gestao-de-consultoria#executar)
+[Ver o código de alocação](https://github.com/Cassio06/sistema-de-gestao-de-consultoria/blob/main/src/main/java/br/com/planilhacerta/service/AlocacaoService.java) · [Rodar a demonstração com dados fictícios](https://github.com/Cassio06/sistema-de-gestao-de-consultoria#executar)
 
 ### [Lote a Lote](https://github.com/Cassio06/lote-a-lote)
 
