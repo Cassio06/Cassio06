@@ -1,41 +1,41 @@
 # Cássio Filipe Braga
 
-**Estudante de Engenharia de Software · Java e backend**
+**Software Engineering student · Java and backend development**
 
-Estudo no iCEV, em Teresina (PI), e busco estágio em desenvolvimento backend. Trabalho com informática e revenda de hardware, onde encontro problemas reais para resolver com software.
+I study Software Engineering at iCEV in Teresina, Brazil, and I'm looking for a backend development internship. Working in IT and hardware resale gives me firsthand experience with problems I can solve through software.
 
-[LinkedIn](https://www.linkedin.com/in/cassio-filipe-braga/) · [E-mail](mailto:cassiofilipe439@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/cassio-filipe-braga/) · [Email](mailto:cassiofilipe439@gmail.com)
 
-## Projetos em destaque
+## Featured projects
 
 ### [Planilha Certa](https://github.com/Cassio06/sistema-de-gestao-de-consultoria)
 
-**Java 17 · Projeto acadêmico em equipe**
+**Java 17 · Academic team project**
 
-Implementei clientes, consultores, contratos, histórico e a fila VIP, que aloca clientes conforme a especialização e a carga de cada consultor.
+I implemented customer and consultant management, contracts, history, and a VIP queue that assigns work according to consultant specialization and workload.
 
-[Ver o código de alocação](https://github.com/Cassio06/sistema-de-gestao-de-consultoria/blob/main/src/main/java/br/com/planilhacerta/service/AlocacaoService.java) · [Rodar a demonstração com dados fictícios](https://github.com/Cassio06/sistema-de-gestao-de-consultoria#executar)
+[Read the allocation code](https://github.com/Cassio06/sistema-de-gestao-de-consultoria/blob/main/src/main/java/br/com/planilhacerta/service/AlocacaoService.java) · [Run the demo with sample data](https://github.com/Cassio06/sistema-de-gestao-de-consultoria#executar)
 
 ### [Lote a Lote](https://github.com/Cassio06/lote-a-lote)
 
-**Gestão de revenda de hardware · Aplicação em uso na minha operação**
+**Hardware resale management · In use in my business**
 
-Uso o Lote a Lote para acompanhar compras, estoque, vendas e margens. Defini os requisitos a partir da rotina da revenda e conduzi a evolução do produto com agentes de IA, que implementaram o código. O repositório público documenta a fundação em desenvolvimento.
+I use Lote a Lote to track purchases, inventory, sales, and margins. I defined the requirements based on my day-to-day work and guided the product's development with AI agents, which wrote the code. The public repository documents the foundation currently in development.
 
 ### [E.V.A.](https://github.com/Cassio06/E.V.A.)
 
-**Projeto autoral em Java · MARK 0 — Fundação**
+**Personal Java project · MARK 0 — Foundation**
 
-Estou construindo o núcleo de uma assistente pessoal que prioriza o uso e o armazenamento local. O primeiro módulo planejado é Rotina, para acompanhar hábitos, treinos, metas e check-ins. Minha proposta de TCC investiga como separar a interpretação pela IA da autorização e execução pelo núcleo Java.
+I'm building the core of a local-first personal assistant. The first planned module, Routine, will track habits, workouts, goals, and check-ins. My capstone proposal explores how to separate AI interpretation from authorization and execution in the Java core.
 
-[Ver a implementação legada de controle de estoque](https://github.com/Cassio06/eva-legado)
+[See the legacy inventory implementation](https://github.com/Cassio06/eva-legado)
 
-## Outros trabalhos
+## Other work
 
-- [Algoritmos e Estruturas de Dados](https://github.com/Cassio06/trabalho-aed1) · Trabalho em dupla. Implementei em Java filas, árvores binárias de busca, árvores AVL e algoritmos de ordenação.
-- [Portal de Empregos Acadêmico](https://github.com/Cassio06/portal-de-empregos) · Sistema em C desenvolvido em equipe, com vagas, candidaturas e persistência em arquivos.
-- Colaboro com a **2 Palitos Studio** no desenvolvimento de um jogo 2D em **C# e Unity**.
+- [Algorithms and Data Structures](https://github.com/Cassio06/trabalho-aed1) · Team of two. I implemented queues, binary search trees, AVL trees, and sorting algorithms in Java.
+- [Academic Job Portal](https://github.com/Cassio06/portal-de-empregos) · Team project in C with job listings, applications, and file-based persistence.
+- I collaborate with **2 Palitos Studio** on a 2D game built with **C# and Unity**.
 
-## O que estou aprofundando
+## What I'm learning
 
-Modelagem de domínio, APIs, SQL e PostgreSQL, testes automatizados e implantação de aplicações em Linux.
+Domain modeling, APIs, SQL and PostgreSQL, automated testing, and deploying applications on Linux.
