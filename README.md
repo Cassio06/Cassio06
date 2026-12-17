@@ -34,10 +34,8 @@ I'm building the core of a local-first personal assistant. The first planned mod
 
 - [Algorithms and Data Structures](https://github.com/Cassio06/trabalho-aed1) · Team of two. I implemented queues, binary search trees, AVL trees, and sorting algorithms in Java.
 - [Academic Job Portal](https://github.com/Cassio06/portal-de-empregos) · Team project in C with job listings, applications, and file-based persistence.
-- [Backup Proxmox](https://github.com/Cassio06/backup-proxmox) · I use rclone to send encrypted backups from my Proxmox server to Google Drive.
 - I collaborate with **2 Palitos Studio** on a 2D game built with **C# and Unity**.
 
 ## What I'm learning
 
 - **Java and backend development:** Domain modeling, API development, SQL and PostgreSQL, and automated testing.
-- **Infrastructure and DevOps:** Deploying applications on Linux in my Proxmox homelab.
